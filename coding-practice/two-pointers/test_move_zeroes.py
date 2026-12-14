@@ -1,3 +1,8 @@
+# Move Zeroes (cold re-solve, Thu Dec 10): move all zeros to the end,
+# keeping the order of the non-zero numbers, in place.
+# Pattern: two pointers (read/write). Time O(n), space O(1).
+
+
 def move_zeroes(nums: list[int]) -> None:
     write = 0
     for read, val in enumerate(nums):

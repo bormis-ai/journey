@@ -1,3 +1,10 @@
+# Max Sum of Subarrays of Size K (cold re-solve, Sun Dec 13).
+# Return the largest sum of any k consecutive numbers; raise
+# ValueError if the list is shorter than k.
+# Pattern: fixed-size sliding window (add the new, drop the old).
+# Time O(n). Space O(1) extra (nums[:k] briefly copies k items).
+
+
 def max_sum(nums: list[int], k: int) -> int:
     if len(nums) < k:
         raise ValueError("Length of list is less than k.")
