@@ -1,3 +1,8 @@
+# @timer decorator (Sun Dec 13, Real Python decorators primer).
+# Prints how long the wrapped function took, then returns its result.
+# Pattern: decorator template + functools.wraps (keeps __name__),
+# time.perf_counter() before and after. Run: uv run timer.py
+
 import functools
 import time
 
